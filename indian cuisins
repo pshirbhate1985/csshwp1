@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>   
+    <title> Indian cuisines</title>
+
+    <style>
+        body {
+            background-color: bisque;
+        }
+        ul {
+            background-color: lightsalmon;
+        }
+        
+    </style>
+
+</head>
+<body>
+    <h1 style="background-color: lightcoral; border: 5px  ;">Indian food </h1>
+
+    <ul>
+        <li> <a href="https://en.wikipedia.org/wiki/Bengali_cuisine">bengali food</a></li>
+        <li> <a href="https://en.wikipedia.org/wiki/South_Indian_cuisine">south indian food</a></li>
+        <li> <a href="https://en.wikipedia.org/wiki/Indian_Chinese_cuisine"> Indian-Chinese food</a></li>
+        <li> <a href="https://en.wikipedia.org/wiki/Gujarati_cuisine">Gujrati food</a></li>
+        <li> <a href="https://en.wikipedia.org/wiki/Rajasthani_cuisine"> Rajasthani food</a></li>
+        <li> <a href="https://en.wikipedia.org/wiki/Mughlai_cuisine">Mughlai food</a></li>
+        
+    
+    </ul>
+
+    <h2>Bengali food</h2>
+    <p style=" background-color: lightgoldenrodyellow;">Bengali cuisine, originating from Bengal (India and Bangladesh), is known for its subtle, fiery flavors staple rice and fish (machhe bhate bangali), and unique multi-course structure. It emphasizes fresh, seasonal ingredients—like mustard  oil, poppy seeds, and freshwater fish—with popular dishes including Macher Jhol, Aloo Posto, Kosha Mangsho, and famous
+    sweets like Rasogolla and Mishti Doi.</p>
+
+    <img src="bengal food . jpeg.jpg"alt="Bengalifood"width="300">
+
+    <h2>south indian food</h2>
+    <p style=" background-color: lightgreen;">A Guide To South Indian Food - Sukhi's South Indian cuisine is a vibrant, predominantly plant-based, and nutritious
+    culinary tradition from India's five southern states. It revolves around staples like rice, lentils, coconut, and
+    tamarind, featuring bold flavors, fermentation, and steaming techniques. Iconic dishes include crispy dosas, fluffy
+    idlis, savory sambar, and coconut-heavy Kerala dishes</p>
+
+    <img src="traditional .jpeg" alt="South Indian food" width="300">
+
+    <h2>Indian-Chinese food</h2>
+    <p style="background-color: lightblue;">Indian Chinese cuisine is a unique, beloved fusion style created by Chinese immigrants in Kolkata, blending Cantonese
+    flavors with fiery Indian spices, garlic, ginger, and soy sauce. It is characterized by stir-frying in a wok (often with
+    cornstarch) to create pungent, spicy dishes like Manchuarian, Hakka noodles, and Schezwan sauce</p>
+    
+    <img src="gettyimages .jpeg" alt="Bengalifood" width="300">
+
+    <h2> Gujrati food </h2>
+     <p style="background-color: lightcyan;">Gujarati cuisine is a predominantly vegetarian, traditional cuisine from Western India, characterized by a distinct
+    balance of sweet, savory, and spicy flavors. Common ingredients include gram flour, lentils, yogurt, and sugar/jaggery.
+    Famous dishes include Dhokla, Fafda-Jalebi, Undhiyu, and Thepla</p>
+
+    <img src="gujarati cuisine .jpeg" alt="Bengalifood" width="300">
+
+    <h2> Rajasthani food </h2>
+    <p style="background-color: lavender;">Rajasthani cuisine is a rich, rustic, and spicy culinary tradition born from arid conditions, featuring iconic dishes
+    like Dal Baati Churma, Ker Sangri, and Laal Maas. Known for its generous use of ghee, lentils, millets, and dairy, the
+    food is hearty and flavorful. Popular staples include Pyaaz Kachori, Gatte ki Sabzi, and the sweet Ghevar.</p>
+    
+    <img src="illustration-traditional-rajasthani-cuisine-food-meal-thali-rajasthan-india-106666237 .jpeg" alt="Bengalifood" width="300">
+
+    <h2>Mughlai food </h2>
+     <p style="background-color: lightpink;">Mughlai cuisine is a rich, aromatic style of cooking originating from the royal kitchens of the Mughal Empire, blending
+    Persian, Turkish, and Indian influences. Characterized by slow-cooked meat, creamy gravies, and generous use of saffron,
+    nuts, and dairy, iconic dishes include Biryani, Murgh Makhani, Kebabs, and Korma.</p>
+
+    <img src="360_F_1886208135_AhflKqAjL3IyosTCV252Xj6s8fyNExt3 .jpeg" alt="mughlai food"
+        width="300">
+
+
+</body>
